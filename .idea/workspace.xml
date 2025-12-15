@@ -4,15 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="afabbb44-0158-4907-a661-a7d54e31f11d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Lab4.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FAQ" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rndm_calc.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rndm_calc2.py" afterDir="false" />
+    <list default="true" id="afabbb44-0158-4907-a661-a7d54e31f11d" name="Changes" comment="4.2 no questions">
+      <change afterPath="$PROJECT_DIR$/Deadlock.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/FAQ" beforeDir="false" afterPath="$PROJECT_DIR$/FAQ" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,6 +24,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "felix26kazze"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/felix26kazze/BSYS-Lab4",
+    "accountId": "9bf02bbc-f070-4e43-9f84-bc6b910f7b3e"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -40,6 +47,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Deadlock.executor": "Run",
     "Python.rndm_calc.executor": "Run",
     "Python.rndm_calc2.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -68,6 +76,19 @@
       <option name="presentableId" value="Default" />
       <updated>1765823813426</updated>
     </task>
+    <task id="LOCAL-00001" summary="4.2 no questions">
+      <option name="closed" value="true" />
+      <created>1765828439784</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1765828439784</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="4.2 no questions" />
+    <option name="LAST_COMMIT_MESSAGE" value="4.2 no questions" />
   </component>
 </project>

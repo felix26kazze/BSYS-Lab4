@@ -1,260 +1,338 @@
 Thread-0: 0 + 1 = 1
-
 Thread-1: 1 + 8 = 9
-
 Thread-2: 6 + 1 = 7
-
 Thread-3: 2 + 1 = 3
-
 Thread-4: 8 + 7 = 15
-
 Thread-5: 7 + 5 = 12
-
 Thread-6: 6 + 0 = 6
-
 Thread-7: 9 + 6 = 15
-
 Thread-8: 3 + 6 = 9
-
 Thread-9: 4 + 0 = 4
 
 Thread-0: 6 + 9 = 15
-
 Thread-1: 1 + 0 = 1
-
 Thread-2: 1 + 5 = 6
-
 Thread-3: 6 + 6 = 12
-
 Thread-4: 9 + 1 = 10
-
 Thread-5: 3 + 2 = 5
-
 Thread-6: 2 + 9 = 11
-
 Thread-7: 9 + 9 = 18
-
 Thread-8: 1 + 2 = 3
-
 Thread-9: 0 + 8 = 8
-
 Thread-0: 1 + 1 = 2
 
 Thread-1: 2 + 6 = 8
-
 Thread-2: 6 + 9 = 15
-
 Thread-3: 0 + 8 = 8
-
 Thread-4: 0 + 0 = 0
-
 Thread-5: 0 + 8 = 8
-
 Thread-6: 8 + 4 = 12
-
 Thread-7: 8 + 4 = 12
-
 Thread-8: 8 + 3 = 11
-
 Thread-9: 2 + 5 = 7
 
 Thread-0: 3 + 0 = 3
-
 Thread-1: 4 + 7 = 11
-
 Thread-2: 3 + 5 = 8
-
 Thread-3: 4 + 4 = 8
-
 Thread-4: 5 + 1 = 6
-
 Thread-5: 6 + 6 = 12
-
 Thread-6: 6 + 1 = 7
-
 Thread-7: 1 + 0 = 1
-
 Thread-8: 4 + 9 = 13
-
 Thread-9: 5 + 6 = 11
 
 Thread-0: 8 + 9 = 17
-
 Thread-1: 7 + 1 = 8
 Thread-2: 3 + 7 = 10
-
-
 Thread-3: 2 + 8 = 10
-
 Thread-4: 4 + 3 = 7
-
 Thread-5: 5 + 9 = 14
-
 Thread-6: 4 + 8 = 12
-
 Thread-7: 6 + 3 = 9
-
 Thread-8: 8 + 8 = 16
-
 Thread-9: 4 + 4 = 8
-
 Thread-0: 7 + 9 = 16
-
 Thread-2: 6 + 2 = 8
-
 Thread-1: 2 + 8 = 10
-
 Thread-4: 6 + 6 = 12
-
 Thread-3: 1 + 3 = 4
-
 Thread-5: 9 + 4 = 13
-
 Thread-6: 4 + 7 = 11
-
 Thread-7: 0 + 0 = 0
-
 Thread-8: 4 + 4 = 8
-
 Thread-9: 7 + 5 = 12
 
 Hello my Name is: Thread-0
-
 Thread-0: c[0] = 1
-
 Thread-0: c[1] = 15
-
 Thread-0: c[2] = 2
-
 Thread-0: c[3] = 3
-
 Thread-0: c[4] = 17
-
 Thread-0: c[5] = 16
 
 Hello my Name is: Thread-2
-
 Thread-2: c[0] = 7
-
 Thread-2: c[1] = 6
-
 Thread-2: c[2] = 15
-
 Thread-2: c[3] = 8
-
 Thread-2: c[4] = 10
-
 Thread-2: c[5] = 8
 
 Hello my Name is: Thread-1
-
 Thread-1: c[0] = 9
-
 Thread-1: c[1] = 1
-
 Thread-1: c[2] = 8
-
 Thread-1: c[3] = 11
-
 Thread-1: c[4] = 8
-
 Thread-1: c[5] = 10
 
 Hello my Name is: Thread-3
-
 Thread-3: c[0] = 3
-
 Thread-3: c[1] = 12
-
 Thread-3: c[2] = 8
-
 Thread-3: c[3] = 8
-
 Thread-3: c[4] = 10
-
 Thread-3: c[5] = 4
 
 Hello my Name is: Thread-5
-
 Thread-5: c[0] = 12
-
 Thread-5: c[1] = 5
-
 Thread-5: c[2] = 8
-
 Thread-5: c[3] = 12
-
 Thread-5: c[4] = 14
-
 Thread-5: c[5] = 13
 
 Hello my Name is: Thread-6
 Hello my Name is: Thread-4
-
 Thread-4: c[0] = 15
-
 Thread-4: c[1] = 10
-
 Thread-4: c[2] = 0
-
 Thread-4: c[3] = 6
-
 Thread-4: c[4] = 7
-
 Thread-4: c[5] = 12
-
-
 Thread-6: c[0] = 6
-
 Thread-6: c[1] = 11
-
 Thread-6: c[2] = 12
-
 Thread-6: c[3] = 7
-
 Thread-6: c[4] = 12
-
 Thread-6: c[5] = 11
 
 Hello my Name is: Thread-7
-
 Thread-7: c[0] = 15
-
 Thread-7: c[1] = 18
-
 Thread-7: c[2] = 12
-
 Thread-7: c[3] = 1
-
 Thread-7: c[4] = 9
-
 Thread-7: c[5] = 0
 
 Hello my Name is: Thread-8
-
 Thread-8: c[0] = 9
-
 Thread-8: c[1] = 3
-
 Thread-8: c[2] = 11
-
 Thread-8: c[3] = 13
-
 Thread-8: c[4] = 16
-
 Thread-8: c[5] = 8
 
 Hello my Name is: Thread-9
-
 Thread-9: c[0] = 4
-
 Thread-9: c[1] = 8
-
 Thread-9: c[2] = 7
-
 Thread-9: c[3] = 11
-
 Thread-9: c[4] = 8
-
 Thread-9: c[5] = 12
 
+4.2
+    stdout vs stderr
+
+    stdout: normale Ausgabe
+
+    stderr: Fehler / Debug
+
+    Race Condition
+    Mehrere Threads greifen gleichzeitig auf gemeinsame Ressourcen zu
+
+    Vermeidung
+    Mutex, Semaphore, Locks
+
+    Semaphore vs Mutex
+
+    Mutex → exklusiv (1 Thread)
+
+    Semaphore → Zähler (n Threads)
+
+4.3
+    num_threads = int(sys.argv[1])
+
+
+    argv[0] # → Programmname, alles andere sind command line arguments die and die main funktion weitergegeben werden ?Kürzel?
+
+    argv[1] # → Das erste Command line Argument als String ausgeben
+
+
+    argc # → Anzahl der command line Argumente
+
+4.4
+❓ Fragen
+
+Sind a und b immer gleich? ❌ Nein (Thread-Reihenfolge)
+
+Deadlock
+    Threads warten gegenseitig auf Locks
+
+    Deadlock vs Race Condition
+
+    Race → falsche Werte die Zeitabhängig sind, meist wenn eine software zur selben zeit ausgeführt wird und die beiden Threads dann unterschiedlich schnell sind
+
+    Deadlock → Stillstand durch locks die nicht fallen gelassen werden
+
+    Deadlock-Bedingungen
+
+    Mutual Exclusion:
+        Rescourcen dürfen nur von einem Prozess auf einmal verwendet werden, aber es gibt gleich viele oder mehr prozesse / threads wie Rescourcen
+
+    Hold & Wait
+        Prozesse warten gegenseitig auf die jeweiligen rescourcen
+
+    No Preemption
+        Rescourcen können einem Prozess nicht wegforciert werden, daher muss ein Prozess (p1) warten bis ein anderer Prozess (p2) der ne Rescource (r2) hat diese freigibt
+        Seine eigene Resource (r1) gibt er nicht her und p1 versucht immer wieder r1 und r2 gleichzeitig zu bekommen
+        das kann ein Live Lock hervorrufen:
+            p1, p2
+            p1 hat r1, p2 hat r2, aber p1 will auch r2 und p2 will auch r1
+            daher: p1 lässt r1 los, p2 lässt r2 los, p2 nimmt dann r1, p1 nimmt dann r2, brauchen aber beide prozesse immer noch beide rescourcen, daher geht das wieder von vorne los
+
+    Circular Wait
+        p1-4
+        r1-4
+        p1 hat r1 wartet auf r2, p2 hat r2 wartet auf r3, p3 hat r3 wartet auf r4, p4 hat r4 wartet auf r1
+
+4.5
+    mkdir project4 project5
+    cd project4
+    touch input.txt output.txt
+    nano input.txt
+
+    cp input.txt /tmp/input_copy.txt
+    cp output.txt ../project5/backup_output.txt
+
+    ❓ Antworten
+
+    Absoluter Pfad: /home/user/project4/input.txt
+
+    Relativer Pfad: ../project4/input.txt
+
+    . → aktuelles Verzeichnis
+
+    .. → Elternverzeichnis
+
+4.6
+    ls -lahi ../project4/
+        total 4.0K
+        inode     permissions  owner group filesize
+        981210544 drwxr-xr-x 2 kazze kazze 41 Dec 15 23:45 .
+        665620785 drwxr-xr-x 4 kazze kazze 38 Dec 15 23:44 ..
+        981210545 -rw-r--r-- 1 kazze kazze 25 Dec 15 23:45 input.txt
+        981210546 -rw-r--r-- 1 kazze kazze  0 Dec 15 23:45 output.txt
+
+    ls -lahi /tmp
+        total 14M
+       inode permissions   owner group filesize
+           1 drwxrwxrwt 23 root    root     860 Dec 15 23:46 .
+         128 drwxr-xr-x 18 root    root     272 Oct 22 23:26 ..
+         843 -rw-r--r--  1 kazze   kazze   897K Dec 15 19:36 builtin-events-scheme11462064908550382672.json
+        1072 -rw-r--r--  1 kazze   kazze    51K Dec 15 19:41 builtin-events-scheme16892218142815177339.json
+        1073 -rw-r--r--  1 kazze   kazze   406K Dec 15 19:41 builtin-events-scheme1787978679759659901.json
+        1075 -rw-r--r--  1 kazze   kazze    11K Dec 15 19:41 builtin-events-scheme6034301048853709069.json
+          79 drwx------  2 kazze   kazze     80 Dec 15 18:42 .com.valvesoftware.Steam.25pfez
+          63 drwxr-x--T  6 kazze   kazze    140 Dec 15 18:42 dumps
+           6 drwxrwxrwt  2 root    root      40 Dec 15 18:42 .font-unix
+         840 drwxr-xr-x  2 kazze   kazze     60 Dec 15 20:54 hsperfdata_kazze
+           4 drwxrwxrwt  2 root    root      80 Dec 15 18:42 .ICE-unix
+        1330 -rw-r--r--  1 kazze   kazze     25 Dec 15 23:46 input_copy.txt
+        1117 -rw-r--r--  1 kazze   kazze    13M Dec 15 19:44 libcatboost4j-prediction16787235880466721974.so
+        1329 -rw-------  1 kazze   kazze    25K Dec 15 23:44 plasma-browser-integration_artwork_OlfdEm.jpg
+          41 drwx------  2 kazze   kazze     40 Dec 15 18:42 plasma-csd-generator.GkVlaU
+          61 -rw-------  1 kazze   kazze   9.4K Dec 15 18:42 plasma-systemmonitor.DdfIjv
+          59 -rw-------  1 kazze   kazze    416 Dec 15 18:42 plasma-systemmonitor.eiKHcu
+          57 -rw-------  1 kazze   kazze    420 Dec 15 18:42 plasma-systemmonitor.FfcrUQ
+        1175 -rw-------  1 kazze   kazze      0 Dec 15 20:30 plasma-systemmonitor.Lcxpbi
+        1178 -rw-------  1 kazze   kazze      0 Dec 15 20:30 plasma-systemmonitor.OFuekH
+        1176 -rw-------  1 kazze   kazze      0 Dec 15 20:30 plasma-systemmonitor.OXKLiV
+        1177 -rw-------  1 kazze   kazze      0 Dec 15 20:30 plasma-systemmonitor.RGTngC
+        1174 -rw-------  1 kazze   kazze      0 Dec 15 20:30 plasma-systemmonitor.zcXjUT
+           2 drwxrwxr-x  2 portage portage   40 Dec 15 18:42 portage
+          68 drwx------  4 kazze   kazze     80 Dec 15 18:42 pressure-vessel-libs-OWD6H3
+          35 srwxrwxrwx  1 kazze   kazze      0 Dec 15 18:42 something
+          82 drwxr-xr-x  2 kazze   kazze     40 Dec 15 18:42 steam
+          84 srwxr-xr-x  1 kazze   kazze      0 Dec 15 18:42 steam_chrome_shmem_uid1000_spid3928
+          83 drwxr-xr-x  2 kazze   kazze     40 Dec 15 18:42 steamHOkhpk
+          15 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-bluetooth.service-gpUbRV
+           7 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-chronyd.service-o6fSTY
+          25 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-colord.service-GPJQSP
+           9 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-iwd.service-G8Q7Pb
+          17 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-polkit.service-p3hGsn
+          33 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-power-profiles-daemon.service-QNGFOQ
+          11 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-systemd-logind.service-83XW0C
+          29 drwx------  3 root    root      60 Dec 15 18:42 systemd-private-93264253b97c4185b843918cf6b78644-upower.service-NDWKwo
+          98 drwx------  3 kazze   kazze     60 Dec 15 18:42 .wine-1000
+          36 -rw-r--r--  1 kazze   kazze     11 Dec 15 18:42 .X0-lock
+          21 -r--r--r--  1 gdm     gdm       11 Dec 15 18:42 .X1024-lock
+          23 -r--r--r--  1 gdm     gdm       11 Dec 15 18:42 .X1025-lock
+           3 drwxrwxrwt  2 root    root     100 Dec 15 18:42 .X11-unix
+           5 drwxrwxrwt  2 root    root      40 Dec 15 18:42 .XIM-unix
+    ls -lahi /proc/self/fd/
+        total 0
+        inode   permissions  owner group filesize
+        1383111 dr-x------ 2 kazze kazze  4 Dec 15 23:48 .
+        1383110 dr-xr-xr-x 9 kazze kazze  0 Dec 15 23:48 ..
+        1387886 lrwx------ 1 kazze kazze 64 Dec 15 23:48 0 -> /dev/pts/1
+        1387887 lrwx------ 1 kazze kazze 64 Dec 15 23:48 1 -> /dev/pts/1
+        1387888 lrwx------ 1 kazze kazze 64 Dec 15 23:48 2 -> /dev/pts/1
+        1387889 lr-x------ 1 kazze kazze 64 Dec 15 23:48 3 -> /proc/202431/fd
+
+    Permissions
+    -rw-r--r--
+    Typ | User | Group | Others
+
+    Inode
+    Metadaten + Speicherort in DiskBlock format + permissiondata
+
+    /proc/self/fd
+    sind verweise / links / verknüpfungen zu den eigentlichen files, da die eigentlichen files woanders sind
+    passiert wenn man files wo doppelt braucht aber den speicher nicht doppelt besetzen will oder aus legacy support gründen
+
+4.7
+    mkdir ../project4/backup
+    mv ../project5/backup_output.txt ../project4/backup/final_backup.txt
+
+    What is the difference between mv and cp?
+    mv ≠ cp
+
+    Rename im gleichen FS → inode bleibt gleich
+
+    Anderes / neues File oder anderes FS → neue inode
+
+    Why does renaming a file within the same filesystem not change its inode number?
+    Der name ist im inode als metadata gespeichert, das file wird nicht geändert oder verändert
+
+    What happens when you rename or move a file across different filesystems?
+    im neuen filesystem muss eine neue datei angelegt werden, beim verschieben wird das original auch gelöscht / als freier speicher makiert
+    eine neue datei bekommt eine inode number
+
+4.8
+    touch studienarbeit.txt
+    chgrp student studienarbeit.txt
+    chmod 664 studienarbeit.txt
+
+
+    chmod 664
+    Owner: rw
+    Group: rw
+    Others: r
+
+    Group Ownership
+
+    chgrp <groupname> file.txt
+
+    Mehrere user können das file ändern oder verschiedene versionen davon offen haben, risiko auf datenverlust oder blödsinn
